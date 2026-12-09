@@ -4,8 +4,6 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Cybersecurity Student
 ---------------------
 
-I've been learning to code and work with cybersecurity tools, as well as data for the last 3 years now. My main spaces of interest are blockchains and forensics.
-
 ### Badges
 
 <b>My GitHub Stats</b>
